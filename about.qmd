@@ -1,0 +1,9 @@
+---
+title: "Amelia Kim"
+---
+
+About this site
+
+```{r}
+1 + 1
+```
