@@ -3,7 +3,7 @@ project:
   output-dir: docs
 
 website:
-  title: "ameliaekim.github.io"
+  title: "Amelia Kim"
   navbar:
     left:
       - href: index.qmd
