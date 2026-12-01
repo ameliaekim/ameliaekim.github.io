@@ -1,0 +1,21 @@
+---
+title: "Hobbies"
+---
+
+### Creating Artwork
+
+I've always had lots of fun creating artwork, especially drawing and painting. It is a great way to relax. 
+
+![I painted this picture of lemons](images/painting.png)
+![This is a painting of a hallway in the house that I grew up in](images/lemons.png)
+
+
+### Playing Piano
+
+I enjoy playing piano my spare time. The most challenging piece I've played is the first movement of Beethoven's Piano Sonata No. 8, commonly known as Sonata Pathétique.
+
+## Skiing
+
+I grew up in Colorado, and my parents taught me how to ski. I’m good enough to do double blacks on snow days, but not good enough to do them on icy days. 
+
+![Me (right) skiing at Winter Park](images/skiing.png)

@@ -1,11 +1,35 @@
 ---
-title: "ameliaekim.github.io"
+title: "Amelia Kim"
+image: my_pic.png
+about:
+  template: trestles
+  image-shape: rectangle
+  image-width: 15em
+  id: ppc
+  links:
+  - text: Email
+    icon: envelope
+    href: mailto:amelia.kim@ucdenver.edu
+  - text: GitHub
+    icon: github
+    href: https://github.com/ameliaekim
+  - text: Instagram
+    icon: instagram
+    href: https://www.instagram.com/ameliaekim?avpt=MW1wYzlyZWNoZTZraw%3D%3D&utm_source=qr
 ---
 
-This is my Quarto website!
+# This is my Quarto website!
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+:::{#ppc}
+## Skills
+- Abstract reasoning
+- Visual thinking
+- Problem-solving
 
-```{r}
-1 + 1
-```
+## Education
+
+I graduated from Silver Creek High School (class of 2023).
+
+I am a senior at CU Denver, completing a dual-degree in Mathematics and Philosophy.
+
+:::

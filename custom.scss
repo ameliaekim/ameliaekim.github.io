@@ -1,0 +1,40 @@
+/*-- scss:defaults --*/
+
+// Background and text
+$body-bg: #E0DFDC;
+$body-color: #3B3B3D;
+
+// Main theme colors
+$primary: #892535;
+$secondary: #B14858;
+
+// Links
+$link-color: #892535;
+$link-hover-color: #5A1420;
+
+// Navigation bar
+$navbar-bg: #5A1420;
+$navbar-fg: #E0DFDC;
+
+/*-- scss:rules --*/
+code span.op {
+  color: #B14858 !important;
+  text-shadow: none;
+}
+
+body {
+  background: #E0DFDC !important;
+  background-image: none !important;
+  color: #3B3B3D;
+}
+
+// Replace neon text glow with dusty rose
+h1, h2, h3, h4, h5, h6 {
+  text-shadow: 0 0 8px rgba(177, 72, 88, 0.35);
+}
+
+// Replace glowing borders on cards
+.card {
+  box-shadow: 0 0 10px rgba(177, 72, 88, 0.25);
+  border-color: #892535;
+}
