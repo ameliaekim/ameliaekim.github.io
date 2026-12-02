@@ -1,16 +1,37 @@
 [
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "Amelia Kim",
-    "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
-  },
-  {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "ameliaekim.github.io",
+    "title": "Amelia Kim",
     "section": "",
-    "text": "This is my Quarto website!\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
+    "text": "Email\n  \n  \n    \n     GitHub\n  \n  \n    \n     Instagram\n  \n\n  \n  \n\n\n\nAbstract reasoning\nVisual thinking\nProblem-solving\n\n\n\n\nI graduated from Silver Creek High School (class of 2023).\nI am a senior at CU Denver, completing a dual-degree in Mathematics and Philosophy."
+  },
+  {
+    "objectID": "index.html#skills",
+    "href": "index.html#skills",
+    "title": "Amelia Kim",
+    "section": "",
+    "text": "Abstract reasoning\nVisual thinking\nProblem-solving"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Amelia Kim",
+    "section": "",
+    "text": "I graduated from Silver Creek High School (class of 2023).\nI am a senior at CU Denver, completing a dual-degree in Mathematics and Philosophy."
+  },
+  {
+    "objectID": "hobbies.html",
+    "href": "hobbies.html",
+    "title": "Hobbies",
+    "section": "",
+    "text": "I’ve always had lots of fun creating artwork, especially drawing and painting. It is a great way to relax."
+  },
+  {
+    "objectID": "hobbies.html#skiing",
+    "href": "hobbies.html#skiing",
+    "title": "Hobbies",
+    "section": "Skiing",
+    "text": "Skiing\nI grew up in Colorado, and my parents taught me how to ski. I’m good enough to do double blacks on snow days, but not good enough to do them on icy days.\n\n\n\nMe (right) skiing at Winter Park"
   }
 ]
